@@ -1,0 +1,14 @@
+{
+  "quiz_attempts": 1,
+  "quiz_correct": 0,
+  "recent_quiz": [
+    {
+      "question": "what is quadratic equation",
+      "correct": false,
+      "score": 0.0,
+      "user_answer": "8twujklfhkja",
+      "correct_answer": "A quadratic equation is a math formula that looks like \\(ax^2 + bx + c = 0\\), where \\(a\\), \\(b\\), and \\(c\\) are numbers and \\(x\\) is what you’re solving for. The “\\(x^2\\)” part means the variable is squared, which gives the graph a nice U‑shaped curve called a parabola. Solving the equation means finding the \\(x\\) values that make the whole expression equal zero—these are the points where the parabola crosses the horizontal axis. Think of it like a seesaw: the \\(x^2\\) is the heavy weight that pulls the curve down, while the \\(x\\) and constant terms adjust how steep and where it lands. When you solve it, you’re finding the exact spots where the seesaw balances at ground level. 🚀",
+      "timestamp": "2026-12-09 09:44:04"
+    }
+  ]
+}

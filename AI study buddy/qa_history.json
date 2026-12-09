@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "topic": "AI & ML",
+    "question": "what is html",
+    "answer": "HTML (Hyper‑Text Markup Language) is the basic “skeleton” of a web page—it tells browsers what text, images, and links to show and how to arrange them. Think of it like a recipe card: it lists the ingredients (content) and the steps (structure) so the kitchen (browser) knows how to cook up a tasty web page. HTML uses tags like `<p>` for paragraphs or `<img>` for pictures to mark up the content, and those tags are read by browsers to display the page correctly. By combining HTML with CSS (for styling) and JavaScript (for interactivity), you can build pretty much any website you can imagine. 🌐",
+    "timestamp": "2026-12-08 19:58:16"
+  },
+  {
+    "id": 2,
+    "topic": "Math",
+    "question": "what is quadratic equation",
+    "answer": "A quadratic equation is a math formula that looks like ax² + bx + c = 0, where **x** is the unknown and a, b, and c are numbers. It’s called “quadratic” because the highest power of x is 2 (a square). Solving it gives you the values of x that make the equation true—those are the roots. Think of it like a ball you throw up: it goes up and then comes down, making a curved “U” shape called a parabola. 🎓",
+    "timestamp": "2026-12-09 09:43:07"
+  },
+  {
+    "id": 3,
+    "topic": "Math",
+    "question": "what is quadratic equation",
+    "answer": "A quadratic equation is a math formula that looks like \\(ax^2 + bx + c = 0\\), where \\(a\\), \\(b\\), and \\(c\\) are numbers and \\(x\\) is what you’re solving for. The “\\(x^2\\)” part means the variable is squared, which gives the graph a nice U‑shaped curve called a parabola. Solving the equation means finding the \\(x\\) values that make the whole expression equal zero—these are the points where the parabola crosses the horizontal axis. Think of it like a seesaw: the \\(x^2\\) is the heavy weight that pulls the curve down, while the \\(x\\) and constant terms adjust how steep and where it lands. When you solve it, you’re finding the exact spots where the seesaw balances at ground level. 🚀",
+    "timestamp": "2026-12-09 09:43:07"
+  },
+  {
+    "id": 4,
+    "topic": "AI & ML",
+    "question": "What is HTML?",
+    "answer": "HTML is the basic language that tells a web browser how to display text, images, and other content on a page. Think of it as the skeleton of a webpage, giving structure and shape to everything you see. With tags like `<h1>` for headings and `<p>` for paragraphs, you can organize information just like arranging furniture in a room. Once the skeleton is set, CSS and JavaScript add style and movement, but without HTML, the page would be just empty space. 🌐",
+    "timestamp": "2026-12-09 09:43:45"
+  },
+  {
+    "id": 5,
+    "topic": "Java",
+    "question": "What is OOP in Java?",
+    "answer": "Object-Oriented Programming (OOP) in Java organizes code into reusable blueprints called classes and real instances called objects, just like a blueprint for a house and the actual houses built from it. Its four main pillars are Encapsulation, Inheritance, Polymorphism, and Abstraction, which keep large programs clean, modular, and easy to maintain! ☕",
+    "timestamp": "2026-12-09 09:44:39"
+  },
+  {
+    "id": 6,
+    "topic": "Python",
+    "question": "Explain Arrays in Python",
+    "answer": "In Python, you usually store ordered collections of items using lists (or the array module and NumPy arrays for numbers), similar to a numbered row of lockers where each locker holds one value. You can quickly look up any item by its index starting at 0, loop through all items, or add and remove elements dynamically! 🐍",
+    "timestamp": "2026-12-09 09:44:39"
+  },
+  {
+    "id": 7,
+    "topic": "Databases",
+    "question": "What is a Database?",
+    "answer": "A database is an organized digital collection of data stored so computers can search, update, and retrieve information in milliseconds. Think of it like a super-smart library catalog where every book, shelf, and borrower is cross-referenced neatly in tables or documents! 🗄️",
+    "timestamp": "2026-12-09 09:44:39"
+  },
+  {
+    "id": 8,
+    "topic": "AI & ML",
+    "question": "Difference between AI and ML?",
+    "answer": "Artificial Intelligence (AI) is the broad goal of making machines perform tasks that normally require human intelligence, while Machine Learning (ML) is a specific subset of AI where computers learn patterns from data instead of following fixed rules. Think of AI as the whole sport of cooking, and ML as learning recipes automatically by tasting thousands of dishes! 🤖",
+    "timestamp": "2026-12-09 09:44:39"
+  },
+  {
+    "id": 9,
+    "topic": "Databases",
+    "question": "give me some vegetables",
+    "answer": "Vegetables are the edible parts of plants—roots, stems, leaves, and sometimes flowers—used mainly for cooking and nutrition. They’re packed with vitamins, minerals, and fiber, making them the sturdy building blocks of a healthy diet. Think of them as the colorful bricks in a garden’s construction kit, each adding strength and flavor to the meal. Some popular examples include carrots, broccoli, spinach, tomatoes, and bell peppers. 🌱",
+    "timestamp": "2026-12-09 10:44:42"
+  },
+  {
+    "id": 10,
+    "topic": "Databases",
+    "question": "give me some vegetables",
+    "answer": "",
+    "timestamp": "2026-12-09 10:44:43"
+  }
+]
